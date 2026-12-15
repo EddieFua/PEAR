@@ -1,6 +1,6 @@
 # PEAR
 
-PEAR is an interpretable deep learning method for PRS- and EHR-augmented risk prediction.
+PEAR is an interpretable deep learning framework that learns shared and modality-specific representations to decouple genetic and clinical risk for biobank-enabled risk prediction and feature selection.
 
 This repository provides R scripts to prepare the data and Python code to generate semantic vectors, train and evaluate PEAR, and export EHR feature gates.
 

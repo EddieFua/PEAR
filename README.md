@@ -170,7 +170,7 @@ python functions/predict.py \
 
 Include `--covariates` only if the model was trained with covariates. The checkpoint stores the semantic vectors, EHR filter, and PRS scaling, so you do not need labels, semantic vectors, or a feature CSV for prediction. Keep new PRS values on the same input scale as the original training files.
 
-The output contains `EID,y_prob` in the same order as the input samples. Predictions come from the selected fold model. The scores are uncalibrated sigmoid outputs between 0 and 1.
+The output contains `EID,y_prob` in the same order as the input samples. Predictions come from the selected fold model.
 
 ## Contact
 

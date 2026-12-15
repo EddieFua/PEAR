@@ -6,8 +6,6 @@ This repository provides R scripts to prepare the data and Python code to genera
 
 ![PEAR Framework](figure/workflow.png)
 
-[High-resolution PDF](figure/workflow.pdf)
-
 ## Repository structure
 
 1. `data_prepare/`: R scripts for phenotype-specific data preparation and PRS calculation.

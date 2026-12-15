@@ -1,0 +1,55 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+example_data/
+outputs/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Sensitive data
+data/
+raw_data/
+processed_data/
+*.csv
+*.tsv
+*.xlsx
+*.parquet
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.pkl
+
+# Public reference dictionary
+!/reference/phecode_definitions1.2.csv
+
+# Model outputs
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+results/
+outputs/
+logs/
+wandb/
+
+# Credentials
+.env
+.env.*
+*.key
+*.pem
+
+# UKB audit reports
+ukb_audit_reports/
+
+# Deprecated figures
+pipeline.jpg

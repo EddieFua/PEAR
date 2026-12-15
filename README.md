@@ -4,7 +4,7 @@ PEAR is an interpretable deep learning framework that learns shared and modality
 
 This repository provides R scripts to prepare the data and Python code to generate semantic vectors, train and evaluate PEAR, and export EHR feature gates.
 
-![PEAR Framework](figure/workflow.png)
+![PEAR Framework](figure/workflow.jpg)
 
 ## Repository structure
 
